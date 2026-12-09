@@ -4,7 +4,7 @@ An agentic voice interviewer for first-round screening. It decides what to ask
 next from what the candidate just said, records every judgement against a
 verbatim quote, and hands the decision to a person.
 
-[![ci](https://github.com/deepanshunegi06/screenr/actions/workflows/ci.yml/badge.svg)](https://github.com/deepanshunegi06/screenr/actions/workflows/ci.yml)
+[![ci](https://github.com/dsnegiii/screenr/actions/workflows/ci.yml/badge.svg)](https://github.com/dsnegiii/screenr/actions/workflows/ci.yml)
 
 ---
 
